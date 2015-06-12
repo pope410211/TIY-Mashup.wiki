@@ -16,5 +16,6 @@
 * [ ] `Color Options`
   * [lighter color options] (http://www.colorcombos.com/images/color-schemes/color-scheme-266-main.png)
   * [darker color options] (http://www.colorcombos.com/images/color-schemes/color-scheme-380-main.png)
-
-
+* [ ] `two beers to start`
+  * B-nektar Zombie Killer
+  * Serra Nevada Kellerweis

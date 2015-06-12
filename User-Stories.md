@@ -10,7 +10,7 @@
 * [ ] `feature/nav-bar-desktop`
   * We have a navigation bar for desktop `viewports` so that users can easily navigate the website for their favorite beer.
     * [Link to issue](https://github.com/pope410211/TIY-Mashup/issues/4)
-* [ ] `feature/nav-bar-mobile1
+* [ ] `feature/nav-bar-mobile1`
   * We have a navigation bar for mobile `viewports` so that users can easily navigate the mobile version of our website
     * [Link to issue]()
 

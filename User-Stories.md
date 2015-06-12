@@ -4,7 +4,7 @@
 * [ ] `feature/brewdb-api`
   * We can access brew's database so that users can fine great beer recipes.
     * [Link to issue]()
-* [ ] `feature/youtube-api`
+* [x] `feature/youtube-api`
   * We can access youtubes api so that users can view a related video to their recipe.
     * [Link to issue]()
 * [ ] `feature/nav-bar-desktop`

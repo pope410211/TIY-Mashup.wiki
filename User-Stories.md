@@ -13,5 +13,8 @@
 * [ ] `feature/nav-bar-mobile1`
   * We have a navigation bar for mobile `viewports` so that users can easily navigate the mobile version of our website
     * [Link to issue]()
+* [ ] `Color Options`
+  * [lighter color options] (http://www.colorcombos.com/images/color-schemes/color-scheme-266-main.png)
+  * [darker color options] (http://www.colorcombos.com/images/color-schemes/color-scheme-380-main.png)
 
 

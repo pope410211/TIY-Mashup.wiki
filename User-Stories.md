@@ -2,10 +2,16 @@
 ###### (Checked user stories have been fleshed out into an issue.
 
 * [ ] `feature/brewdb-api`
-  * We can access brew's database so that users can fine great beer recipes
+  * We can access brew's database so that users can fine great beer recipes.
     * [Link to issue]()
 * [ ] `feature/youtube-api`
-  * We can access youtubes api so that users can view a related video to their recipe
+  * We can access youtubes api so that users can view a related video to their recipe.
+    * [Link to issue]()
+* [ ] `feature/nav-bar-desktop`
+  * We have a navigation bar for desktop `viewports` so that users can easily navigate the website for their favorite beer.
+    * [Link to issue]()
+* [ ] `feature/nav-bar-mobile1
+  * We have a navigation bar for mobile `viewports` so that users can easily navigate the mobile version of our website
     * [Link to issue]()
 
 

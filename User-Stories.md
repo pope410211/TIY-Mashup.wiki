@@ -19,3 +19,7 @@
 * [ ] `two beers to start`
   * B-nektar Zombie Killer
   * Serra Nevada Kellerweis
+* [ ] `Feature/drop-down-box-working`
+  * We have a drop down box, so that our guests can change beers.
+    * [Link to issue]()
+

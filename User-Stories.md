@@ -22,4 +22,6 @@
 * [x] `Feature/drop-down-box-working`
   * We have a drop down box, so that our guests can change beers.
     * [Link to issue](https://github.com/pope410211/TIY-Mashup/issues/10)
-
+* [x] `feature/youtube-vid-added`
+  * We have videos so our guest can view the beer & learn the beer
+    * [Link to issue](https://github.com/pope410211/TIY-Mashup/issues/13)

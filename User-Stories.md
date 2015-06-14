@@ -21,5 +21,5 @@
   * Serra Nevada Kellerweis
 * [ ] `Feature/drop-down-box-working`
   * We have a drop down box, so that our guests can change beers.
-    * [Link to issue]()
+    * [Link to issue](https://github.com/pope410211/TIY-Mashup/issues/10)
 
